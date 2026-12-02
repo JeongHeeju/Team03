@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Model weights and caches
+.cache/
+hf_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Raw evaluation logs and datasets
+results/
+*.jsonl
+*.jsonl.gz
+*.log
+log_*.txt
+
+# Temporary files
+.DS_Store
+*_test.csv
+*_test_summary.csv
+test.csv
+
+# Individual-level evaluation records
+email_priming_5seeds.csv
+infill_all_samples.csv
+out_perturbed.csv
+out_standard.csv
+uuid_priming_1b100b_perturbed.csv
+uuid_fullprefix_1b100b_perturbed.csv
+uuid_partial_match_analysis.csv
+uuid_likelihood_unified_*_raw.csv
+uuid_likelihood_unified_*_paired.csv
+uuid_likelihood_unified_*_candidates.csv
+
+# Upstream data
+plotting_data/
