@@ -57,7 +57,9 @@ Likelihood effects and margins are reported in nats.
 | analyze_nameonly_all_models.py | Name-only aggregate analysis |
 
 The separate team-member reproduction implementation
-is not included in this repository.
+(full HUBBLE Fig. 8 reproduction across the eight core models)
+is not included in this repository. It is available at
+https://github.com/mongzart/hubble-fig8-repro
 
 ## Environment
 
